@@ -1,0 +1,17 @@
+{
+  "name": "riverwishmobile",
+  "main": "worker.js",
+  "compatibility_date": "2025-01-01",
+  "assets": {
+    "directory": "./dist",
+    "binding": "ASSETS",
+    "run_worker_first": ["/api/*"]
+  },
+  "d1_databases": [
+    {
+      "binding": "DB",
+      "database_name": "wishes",
+      "database_id": "c90e68dd-ab35-47f0-a917-dc9d7b833814"
+    }
+  ]
+}
